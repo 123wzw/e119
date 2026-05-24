@@ -1,0 +1,28 @@
+[workspace]
+members = [
+    "crates/dns-protocol",
+    "crates/dns-server",
+    "crates/dns-cli",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+tokio = { version = "1.35", features = ["full"] }
+bytes = "1.5"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+clap = { version = "4.4", features = ["derive"] }
+lru = "0.12"
+prometheus = { version = "0.13", features = ["process"] }
+hyper = { version = "1.0", features = ["full"] }
+http-body-util = "0.1"
+anyhow = "1.0"
+num_enum = "0.7"

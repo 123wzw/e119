@@ -1,0 +1,21 @@
+# DNS Server Configuration
+
+# Listen address for DNS server (UDP and TCP)
+listen_addr = "0.0.0.0:53"
+
+# Metrics server address for Prometheus
+metrics_addr = "127.0.0.1:9153"
+
+# DNS over HTTPS (DoH) server configuration
+doh_enabled = true
+doh_addr = "127.0.0.1:3000"
+
+# Upstream DNS servers for recursive queries
+upstream_dns = [
+    "8.8.8.8:53",    # Google DNS
+    "8.8.4.4:53",    # Google DNS
+    "1.1.1.1:53",    # Cloudflare DNS
+]
+
+# LRU cache size (number of entries)
+cache_size = 10000
